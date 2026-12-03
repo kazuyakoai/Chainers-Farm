@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f4f5ee"><title>Chainer’s Farm Optimizer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="app-shell">
+  <aside class="sidebar" id="sidebar">
+    <a class="brand" href="#dashboard"><span class="brand-mark">✳</span><span><b>fieldnote</b><small>CHAINER’S FARM</small></span></a>
+    <div class="farm-card"><div class="farm-icon">🌱</div><div><b>My farm</b><small>Local workspace</small></div><span class="online-dot"></span></div>
+    <nav class="nav"><p class="nav-label">WORKSPACE</p>
+      <button class="nav-link active" data-view="dashboard"><span>▦</span> Overview</button>
+      <button class="nav-link" data-view="feed"><span>◉</span> Feed planner</button>
+      <button class="nav-link" data-view="biopoints"><span>↗</span> Biopoint planner</button>
+      <p class="nav-label nav-gap">YOUR FARM</p>
+      <button class="nav-link" data-view="animals"><span>♧</span> Animals <i id="animalBadge">0</i></button>
+      <button class="nav-link" data-view="crops"><span>❋</span> Crops <i id="cropBadge">0</i></button>
+      <p class="nav-label nav-gap">PREFERENCES</p>
+      <button class="nav-link" data-view="settings"><span>⚙</span> Game data</button>
+    </nav>
+    <div class="sidebar-bottom"><div class="help-card"><div class="help-emoji">📖</div><b>Know your numbers</b><p>Enter your game data to get reliable farm plans.</p><button data-view="settings">Set up game data <span>→</span></button></div><div class="local-note"><span>●</span> Saved on this device</div></div>
+  </aside>
+  <main class="main-area">
+    <header class="topbar"><button class="menu-button" id="menuButton" aria-label="Toggle menu">☰</button><div class="crumb"><span>Farm workspace</span><b>/</b><strong id="crumbTitle">Overview</strong></div><div class="top-actions"><span class="today-label" id="dateLabel"></span><button class="avatar" title="Farm profile">F</button></div></header>
+    <div class="content" id="content"></div>
+    <footer class="footer">Chainer’s Farm Optimizer <span>·</span> Built for thoughtful farming <span class="footer-leaf">✳</span></footer>
+  </main>
+</div>
+<div id="modalRoot"></div><div class="toast" id="toast" role="status"></div>
+<script src="app.js"></script>
+</body></html>
