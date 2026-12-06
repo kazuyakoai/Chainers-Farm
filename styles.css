@@ -7,3 +7,5 @@
 .catalog-edit-number{width:84px;border:1px solid #e5e9e1;border-radius:8px;padding:7px 8px;font:10px 'DM Sans',sans-serif;color:#344238;background:#fbfcf8;outline:none}.catalog-edit-number:focus{border-color:#8ead8c;box-shadow:0 0 0 3px #eaf1e7;background:#fff}.catalog-grid-table td .inventory-quantity{width:84px}
 .inventory-table-head{display:flex;align-items:flex-start;justify-content:space-between;gap:16px}.inventory-table-head .card-head{flex:1}.inventory-sort{min-width:220px}.inventory-sort select{border:1px solid #e5e9e1;border-radius:8px;padding:9px 10px;background:#fbfcf8;color:#344238;font:11px 'DM Sans',sans-serif}@media(max-width:600px){.inventory-table-head{flex-direction:column}.inventory-sort{width:100%}}
 
+.inventory-controls{display:flex;align-items:center;gap:16px}.inventory-controls .checkline{white-space:nowrap}.inventory-controls .inventory-sort{min-width:220px}@media(max-width:900px){.inventory-controls{align-items:flex-start;flex-direction:column;gap:10px}}
+
