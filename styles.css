@@ -10,4 +10,5 @@
 .inventory-controls{display:flex;align-items:center;gap:16px}.inventory-controls .checkline{white-space:nowrap}@media(max-width:900px){.inventory-controls{align-items:flex-start;flex-direction:column;gap:10px}}
 
 .sortable-header{display:inline-flex;align-items:center;gap:4px}.sort-arrows{display:inline-flex;flex-direction:column;vertical-align:middle;line-height:8px}.sort-arrows button{border:0;background:transparent;color:#bac2ba;font:700 8px/8px DM Sans,sans-serif;padding:0 2px;cursor:pointer}.sort-arrows button:hover,.sort-arrows button.active{color:#39764d}
+.inventory-stats .stat-value{color:#65786a}
 
